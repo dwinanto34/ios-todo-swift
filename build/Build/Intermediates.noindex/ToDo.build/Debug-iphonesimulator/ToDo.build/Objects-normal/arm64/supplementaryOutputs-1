@@ -1,0 +1,24 @@
+"/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/ToDo/ViewControllers/DetailViewController.swift":
+  swift-dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/DetailViewController.swiftdeps"
+  diagnostics: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/DetailViewController.dia"
+  const-values: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/DetailViewController.swiftconstvalues"
+  object: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/DetailViewController.o"
+  dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/DetailViewController.d"
+"/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/ToDo/ViewControllers/InputViewController.swift":
+  diagnostics: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/InputViewController.dia"
+  object: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/InputViewController.o"
+  const-values: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/InputViewController.swiftconstvalues"
+  dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/InputViewController.d"
+  swift-dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/InputViewController.swiftdeps"
+"/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/ToDo/Views/ItemCell.swift":
+  swift-dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ItemCell.swiftdeps"
+  object: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ItemCell.o"
+  diagnostics: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ItemCell.dia"
+  dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ItemCell.d"
+  const-values: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ItemCell.swiftconstvalues"
+"/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/ToDo/Network/Token.swift":
+  diagnostics: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Token.dia"
+  object: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Token.o"
+  dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Token.d"
+  swift-dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Token.swiftdeps"
+  const-values: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Token.swiftconstvalues"

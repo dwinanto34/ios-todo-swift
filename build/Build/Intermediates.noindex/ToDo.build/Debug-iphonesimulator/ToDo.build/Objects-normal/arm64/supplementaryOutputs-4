@@ -1,0 +1,18 @@
+"/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/ToDo/Models/ToDoItemManager.swift":
+  object: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ToDoItemManager.o"
+  swift-dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ToDoItemManager.swiftdeps"
+  const-values: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ToDoItemManager.swiftconstvalues"
+  dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ToDoItemManager.d"
+  diagnostics: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/ToDoItemManager.dia"
+"/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/ToDo/Others/Constants.swift":
+  diagnostics: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Constants.dia"
+  const-values: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Constants.swiftconstvalues"
+  dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Constants.d"
+  swift-dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Constants.swiftdeps"
+  object: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/Constants.o"
+"/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/DerivedSources/GeneratedAssetSymbols.swift":
+  const-values: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues"
+  swift-dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps"
+  diagnostics: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/GeneratedAssetSymbols.dia"
+  object: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  dependencies: "/opt/codegen/workdir/workdir_codegen_20260506_101646/ios-todo-swift/build/Build/Intermediates.noindex/ToDo.build/Debug-iphonesimulator/ToDo.build/Objects-normal/arm64/GeneratedAssetSymbols.d"
