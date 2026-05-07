@@ -91,8 +91,7 @@ class InputViewController: UIViewController {
   }
   
   @IBAction func cancel() {
-    // BUG: Cancel button does nothing now
-    return
+    dismiss(animated: true, completion: nil)
   }
 }
 
