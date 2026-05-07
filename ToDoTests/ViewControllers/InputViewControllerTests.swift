@@ -8,6 +8,7 @@
 
 import XCTest
 import CoreLocation
+import MapKit
 @testable import ToDo
 
 class InputViewControllerTests: XCTestCase {
@@ -97,7 +98,7 @@ class InputViewControllerTests: XCTestCase {
     
     mockInputViewController.save()
     
-    placemark = MockPlacemark()
+    placemark = MockPlacemark(placemark: MKPlacemark(coordinate: CLLocationCoordinate2D()))
     let coordinate = CLLocationCoordinate2DMake(37.3316851,
                                                 -122.0300674)
     placemark.mockCoordinate = coordinate
@@ -182,9 +183,17 @@ extension InputViewControllerTests {
   }
   
   class MockPlacemark : CLPlacemark {
-    
+
     var mockCoordinate: CLLocationCoordinate2D?
-    
+
+    required init?(coder: NSCoder) {
+      super.init(coder: coder)
+    }
+
+    override init(placemark: CLPlacemark) {
+      super.init(placemark: placemark)
+    }
+
     override var location: CLLocation? {
       guard let coordinate = mockCoordinate else {
         return CLLocation()
