@@ -49,7 +49,11 @@ class InputViewControllerTests: XCTestCase {
   func test_init_hasCanelButton() {
     XCTAssertTrue(inputViewController.cancelButton.isDescendant(of: inputViewController.view))
   }
-  
+
+  func test_cancelButton_hasExpectedTitle() {
+    XCTAssertEqual(inputViewController.cancelButton.title(for: .normal), "cancel adding todo")
+  }
+
   func test_init_hasSaveButton() {
     XCTAssertTrue(inputViewController.saveButton.isDescendant(of: inputViewController.view))
   }
